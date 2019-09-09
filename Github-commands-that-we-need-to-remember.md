@@ -6,7 +6,7 @@ We don't want to spend too much time on googling things we already accomplished.
 # link: url
 # title: titleName
   ## photo: photo (optional)
-  ## codedesc: code descritpion (optional)
+  ## codedesc: code description (optional)
   ## code: code (optional)
 ***
 link: https://stackoverflow.com/questions/16329776/how-to-keep-a-git-branch-in-sync-with-master
